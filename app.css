@@ -1,0 +1,57 @@
+html {
+  overflow: hidden;
+  background-color: black;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+body {
+  -ms-touch-action: none;
+
+  overflow: hidden;
+  /* background-image: url("./img/backgrounds/tile.png"); */
+
+  /* background-size: 100% 100%; */
+  /* background-size: cover; */
+  /* background-repeat: no-repeat; */
+  object-fit: cover;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.game-background,
+#main-background {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  top: -50%;
+  left: -50%;
+  z-index: -1;
+  background: url(img/backgrounds/tile.png) 0 0 repeat;
+  /* -webkit-transform: rotate(-13deg); */
+  /* transform: rotate(-13deg); */
+}
+
+.game-background:before {
+  position: relative;
+  overflow: hidden;
+  -webkit-transform: rotate(13deg);
+  transform: rotate(13deg);
+}
+
+@font-face {
+  font-family: "Germania One";
+  src: url("fonts/GermaniaOne-Regular.woff2") format("woff2"),
+    url("fonts/GermaniaOne-Regular.woff") format("woff"),
+    url("fonts/GermaniaOne-Regular.ttf") format("truetype"),
+    url("fonts/GermaniaOne-Regular.svg#GermaniaOne-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
